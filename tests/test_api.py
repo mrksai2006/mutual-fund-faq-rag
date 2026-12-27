@@ -120,7 +120,10 @@ def test_chat_factual_answer(client: TestClient, pipeline: Pipeline) -> None:
     assert payload["type"] == "answer"
     assert "1.03" in payload["text"]
     assert payload["citation"]["url"].startswith("https://groww.in/mutual-funds/")
-    assert payload["footer"] == "Last updated from sources: 2026-08-21"
+    retrieval = pipeline.retriever.retrieve(
+        "What is the expense ratio of HDFC Large Cap Fund Direct Growth?"
+    )
+    assert payload["footer"] == f"Last updated from sources: {retrieval.chunks[0].document_date}"
     assert payload["disclaimer"] == DISCLAIMER
 
 

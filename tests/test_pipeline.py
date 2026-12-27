@@ -88,12 +88,12 @@ def test_pipeline_generates_valid_answer_with_mock(indexed_retriever: Retriever)
     assert response.type == "answer"
     assert "1.03%" in response.text or "1.03" in response.text
     assert response.citation["url"].startswith("https://groww.in/mutual-funds/")
-    assert response.footer == "Last updated from sources: 2026-08-21"
     assert response.disclaimer == DISCLAIMER
 
     retrieval = indexed_retriever.retrieve(
         "What is the expense ratio of HDFC Large Cap Fund Direct Growth?"
     )
+    assert response.footer == f"Last updated from sources: {retrieval.chunks[0].document_date}"
     chunk_urls = tuple(chunk.source_url for chunk in retrieval.chunks)
     validation = validate_answer(response, allowed_chunk_urls=chunk_urls)
     assert validation.valid is True
