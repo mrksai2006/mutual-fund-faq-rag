@@ -3,10 +3,10 @@ HDFC Small Cap Fund Direct Growth
 Equity
 Small Cap
 Very High Risk
-+9.98
++6.61
 %
 3Y annualised
-+0.21
+-0.51
 %
 1D
 1M
@@ -15,16 +15,16 @@ Very High Risk
 3Y
 5Y
 All
-NAV: 30 Sep '26
-₹156.27
+NAV: 24 Dec '26
+₹155.08
 Min. for SIP
 ₹100
 Fund size (AUM)
-₹41,890.86 Cr
+₹40,825.89 Cr
 Expense ratio
 0.78%
 Rating
-3
+2
 
 Return calculator
 
@@ -39,22 +39,22 @@ Historic returns
 Returns
 1 year
 ₹60,000
-₹60,244
-+ 0.41 %
+₹60,504
++ 0.84 %
 3 years
 ₹1,80,000
-₹1,90,924
-+ 6.07 %
+₹1,85,435
++ 3.02 %
 5 years
 ₹3,00,000
-₹4,05,295
-+ 35.10 %
+₹3,89,796
++ 29.93 %
 10 years
 ₹6,00,000
-₹14,92,143
-+ 148.69 %
+₹14,28,517
++ 138.09 %
 
-Holdings ( 87 )
+Holdings ( 90 )
 
 Name
 Sector
@@ -63,351 +63,363 @@ Assets
 Repo
 Unspecified
 Repo
-10.25%
+8.99%
 Firstsource Solutions Ltd
 Industrials
 Equity
-3.71%
+4.00%
 Aster DM Healthcare Ltd
 Healthcare
 Equity
-3.56%
+3.70%
 Gabriel India Ltd
 Consumer Discretionary
+Equity
+3.41%
+Bank Of Baroda
+Financial
 Equity
 3.25%
 eClerx Services Ltd
 Technology
 Equity
-3.09%
-Bank Of Baroda
-Financial
-Equity
-2.67%
-Indian Bank
-Financial
-Equity
-2.08%
-Krishna Institute Of Medical Sciences Ltd
-Healthcare
-Equity
-2.01%
-Eris Lifesciences Ltd
-Healthcare
-Equity
-2.00%
-Apar Industries Ltd
-Diversified
-Equity
-1.90%
-Pearl Global Industries Ltd
-Consumer Discretionary
-Equity
-1.77%
-The Federal Bank Ltd
-Financial
-Equity
-1.77%
-Sudarshan Chemical Industries Ltd
-Materials
-Equity
-1.75%
-Home First Finance Company India Ltd
-Financial
-Equity
-1.69%
-Vijaya Diagnostic Centre Ltd
-Healthcare
-Equity
-1.67%
+2.42%
 PVR Ltd
 Consumer Discretionary
 Equity
-1.66%
-Chalet Hotels Ltd
-Consumer Discretionary
-Equity
-1.63%
-Kalpataru Power Transmission Ltd
-Industrials
-Equity
-1.55%
-City Union Bank Ltd
+2.32%
+Indian Bank
 Financial
 Equity
-1.46%
-Suprajit Engineering Ltd
+2.28%
+Pearl Global Industries Ltd
 Consumer Discretionary
 Equity
-1.42%
+2.28%
+Krishna Institute Of Medical Sciences Ltd
+Healthcare
+Equity
+2.13%
+Eris Lifesciences Ltd
+Healthcare
+Equity
+2.07%
+The Federal Bank Ltd
+Financial
+Equity
+1.92%
+Vijaya Diagnostic Centre Ltd
+Healthcare
+Equity
+1.78%
+Home First Finance Company India Ltd
+Financial
+Equity
+1.74%
 The Great Eastern Shipping Company Ltd
 Energy & Utilities
 Equity
-1.41%
-Sonata Software Ltd
-Technology
+1.73%
+Chalet Hotels Ltd
+Consumer Discretionary
 Equity
-1.40%
+1.66%
+Apar Industries Ltd
+Industrials
+Equity
+1.54%
+Sudarshan Chemical Industries Ltd
+Materials
+Equity
+1.54%
+Kalpataru Power Transmission Ltd
+Industrials
+Equity
+1.51%
+City Union Bank Ltd
+Financial
+Equity
+1.50%
+Timken India Ltd
+Industrials
+Equity
+1.34%
+Suprajit Engineering Ltd
+Consumer Discretionary
+Equity
+1.33%
+Godrej Consumer Products Ltd
+Consumer Staples
+Equity
+1.33%
 Power Mech Projects Ltd
 Industrials
 Equity
 1.32%
-Akzo Nobel India Ltd
-Materials
-Equity
-1.32%
-Timken India Ltd
-Industrials
-Equity
-1.31%
-Vardhman Textiles Ltd
-Consumer Discretionary
-Equity
-1.28%
 Dodla Dairy Ltd
 Consumer Staples
 Equity
-1.28%
-Godrej Consumer Products Ltd
-Consumer Staples
+1.31%
+Akzo Nobel India Ltd
+Materials
 Equity
-1.27%
+1.26%
 Aditya Vision Ltd
 Consumer Discretionary
 Equity
-1.26%
+1.21%
+Vardhman Textiles Ltd
+Consumer Discretionary
+Equity
+1.21%
 Blue Dart Express Ltd
 Industrials
 Equity
-1.22%
-Equitas Small Finance Bank Ltd
-Financial
-Equity
 1.20%
-Redington Ltd
-Technology
-Equity
-1.16%
-LG Balakrishnan & Brothers Ltd
-Industrials
-Equity
-1.12%
 Fiem Industries Ltd
 Consumer Discretionary
 Equity
-1.10%
-JK Tyre & Industries Ltd
-Consumer Discretionary
-Equity
-1.09%
-Fortis Healthcare Ltd
-Healthcare
-Equity
-1.08%
-Vishal Mega Mart Ltd.
-Consumer Staples
-Equity
-1.08%
-Voltamp Transformers Ltd
-Industrials
-Equity
-1.05%
-VRL Logistics Ltd
-Industrials
-Equity
-1.04%
-Indigo Paints Ltd
-Materials
-Equity
-1.03%
-Mahindra CIE Automotive Ltd
-Consumer Discretionary
-Equity
-1.01%
-Sharda Cropchem Ltd
-Materials
-Equity
-1.00%
-Transport Corporation Of India Ltd
-Industrials
-Equity
-0.99%
-NRB Bearings Ltd
-Industrials
-Equity
-0.97%
+1.16%
 Zensar Technologies Ltd
 Technology
 Equity
-0.93%
-Shoppers Stop Ltd
+1.13%
+JK Tyre & Industries Ltd
 Consumer Discretionary
 Equity
-0.92%
-Lumax Industries Ltd
+1.12%
+Sonata Software Ltd
+Technology
+Equity
+1.12%
+Redington Ltd
+Technology
+Equity
+1.09%
+LG Balakrishnan & Brothers Ltd
 Consumer Discretionary
 Equity
-0.90%
-Tega Industries Ltd
-Industrials
-Equity
-0.88%
+1.08%
 UTI Asset Management Company Ltd
 Financial
 Equity
+1.05%
+Mahindra CIE Automotive Ltd
+Consumer Discretionary
+Equity
+1.04%
+Vishal Mega Mart Ltd.
+Consumer Discretionary
+Equity
+1.00%
+NRB Bearings Ltd
+Industrials
+Equity
+0.99%
+VRL Logistics Ltd
+Industrials
+Equity
+0.97%
+Voltamp Transformers Ltd
+Industrials
+Equity
+0.96%
+Shoppers Stop Ltd
+Consumer Discretionary
+Equity
+0.95%
+Indigo Paints Ltd
+Materials
+Equity
+0.93%
+Sharda Cropchem Ltd
+Materials
+Equity
+0.91%
+Tega Industries Ltd
+Industrials
+Equity
+0.91%
+Fortis Healthcare Ltd
+Healthcare
+Equity
+0.90%
+Equitas Small Finance Bank Ltd
+Financial
+Equity
 0.87%
-Kirloskar Ferrous Industries Ltd
+Lumax Industries Ltd
+Consumer Discretionary
+Equity
+0.85%
+Usha Martin Ltd
 Materials
 Equity
 0.85%
+Transport Corporation Of India Ltd
+Industrials
+Equity
+0.80%
 Chambal Fertilisers & Chemicals Ltd
 Materials
 Equity
-0.84%
+0.77%
+DHFL VYSYA HOUSING FINANCE LIMITED EQ
+Financial
+Equity
+0.77%
+Kirloskar Ferrous Industries Ltd
+Materials
+Equity
+0.74%
 SKF India (Industrial) Ltd
 Industrials
 Equity
-0.79%
+0.68%
+GMM Pfaudler Ltd
+Industrials
+Equity
+0.68%
 Tata Steel Ltd
 Materials
 Equity
-0.68%
-Mastek Ltd
-Technology
-Equity
-0.66%
-Unichem Laboratories Ltd
-Healthcare
-Equity
-0.66%
-Redtape Ltd
-Consumer Discretionary
-Equity
-0.66%
+0.63%
 The Anup Engineering Ltd
 Industrials
 Equity
 0.63%
-DHFL VYSYA HOUSING FINANCE LIMITED EQ
-Financial
-Equity
-0.63%
-Bajaj Consumer Care Ltd
-Consumer Staples
+Vedant Fashions Ltd
+Consumer Discretionary
 Equity
 0.59%
-PNC Infratech Ltd
-Industrials
+Unichem Laboratories Ltd
+Healthcare
 Equity
-0.59%
+0.58%
+Redtape Ltd
+Consumer Discretionary
+Equity
+0.57%
+Mastek Ltd
+Technology
+Equity
+0.56%
 Wakefit Innovations Ltd.
 Consumer Discretionary
 Equity
-0.56%
-GMM Pfaudler Ltd
-Industrials
+0.54%
+Bajaj Consumer Care Ltd
+Consumer Staples
 Equity
-0.53%
-Bajaj Electricals Ltd
-Consumer Discretionary
-Equity
-0.49%
-KEC International Ltd
-Diversified
-Equity
-0.49%
+0.48%
 Gateway Distriparks Ltd
 Industrials
 Equity
-0.43%
-GNA Axles Ltd
+0.44%
+Bajaj Electricals Ltd
 Consumer Discretionary
 Equity
-0.42%
-Ion Exchange (India) Ltd
-Industrials
-Equity
-0.42%
-SKF India Ltd
-Industrials
-Equity
-0.41%
-Kei Industries Ltd
-Industrials
-Equity
-0.41%
+0.43%
 Awfis Space Solutions Ltd.
 Industrials
 Equity
-0.41%
-La Opala RG Ltd
+0.43%
+Paras Healthcare Ltd.
+Healthcare
+Equity
+0.42%
+GNA Axles Ltd
 Consumer Discretionary
 Equity
-0.38%
-Insecticides (India) Ltd
-Materials
-Equity
-0.38%
-Vesuvius India Ltd
+0.41%
+PNC Infratech Ltd
 Industrials
 Equity
-0.38%
-Vedant Fashions Ltd
-Consumer Discretionary
+0.39%
+SKF India Ltd
+Industrials
+Equity
+0.39%
+Jupiter Life Line Hospitals Ltd.
+Healthcare
 Equity
 0.37%
 Gujarat Pipavav Port Ltd
 Industrials
 Equity
-0.35%
-IFGL Refractories Ltd
+0.37%
+Vesuvius India Ltd
 Industrials
 Equity
-0.33%
-G R Infraprojects Ltd
+0.36%
+KEC International Ltd
 Industrials
 Equity
-0.31%
-Jupiter Life Line Hospitals Ltd.
-Healthcare
+0.36%
+Insecticides (India) Ltd
+Materials
 Equity
-0.30%
+0.36%
 Emami Ltd
 Consumer Staples
 Equity
-0.29%
-DB Corp Ltd
+0.35%
+La Opala RG Ltd
+Consumer Discretionary
+Equity
+0.35%
+Ion Exchange (India) Ltd
 Industrials
 Equity
-0.22%
-Goodyear India Ltd
-Consumer Discretionary
+0.33%
+IFGL Refractories Ltd
+Industrials
 Equity
-0.22%
-Sula Vineyards Ltd
-Consumer Staples
+0.28%
+Kei Industries Ltd
+Industrials
 Equity
-0.21%
-Brainbees Solutions Ltd.
-Consumer Discretionary
+0.28%
+G R Infraprojects Ltd
+Industrials
 Equity
-0.20%
+0.27%
 BEML Ltd
 Industrials
 Equity
-0.19%
+0.24%
+Goodyear India Ltd
+Consumer Discretionary
+Equity
+0.21%
+Sula Vineyards Ltd
+Consumer Staples
+Equity
+0.20%
+Triveni Turbine Ltd
+Industrials
+Equity
+0.17%
+DB Corp Ltd
+Industrials
+Equity
+0.17%
 Carborundum Universal Ltd
 Materials
 Equity
-0.17%
-Net Current Assets
-Unspecified
-Net Current Assets
-0.11%
+0.16%
+Finolex Cables Ltd
+Industrials
+Equity
+0.12%
 TCI Express Ltd
 Industrials
 Equity
-0.06%
+0.04%
+Net Payables
+Unspecified
+Net Payables
+-0.08%
 See All
 
 Minimum investments
@@ -439,19 +451,19 @@ Name
 10Y
 All
 Fund returns
-+10.0%
-+14.1%
-+17.3%
++6.6%
++13.7%
 +18.1%
++17.7%
 Category average ( Equity Small Cap )
-+16.8%
-+16.4%
-+17.8%
-+20.4%
++11.8%
++15.8%
++18.8%
++19.9%
 Rank ( Equity Small Cap )
-34
-18
-6
+35
+19
+7
 --
 
 Understand terms
@@ -504,37 +516,67 @@ Name
 1Y
 3Y
 Fund Size(Cr)
-ITI Small Cap Fund Direct Growth
-+22.17%
-+23.65%
-3,602.84
-Bandhan Small Cap Fund Direct Growth
-+12.63%
-+23.60%
-34,176.02
+Select Invesco India Small Cap Fund Direct Growth to compare
 Invesco India Small Cap Fund Direct Growth
-+15.89%
-+21.91%
-15,744.40
-Sundaram Small Cap Fund Direct Growth
-+15.94%
-+16.10%
-4,155.35
++26.92%
++20.76%
+19,297.84
+Select ITI Small Cap Fund Direct Growth to compare
+ITI Small Cap Fund Direct Growth
++24.82%
++18.87%
+3,936.31
+Select Bandhan Small Cap Fund Direct Growth to compare
+Bandhan Small Cap Fund Direct Growth
++9.45%
++17.36%
+38,707.51
+Select Quant Small Cap Fund Direct Plan Growth to compare
+Quant Small Cap Fund Direct Plan Growth
++11.98%
++11.31%
+35,265.52
+Select Nippon India Small Cap Fund Direct Growth to compare
 Nippon India Small Cap Fund Direct Growth
-+9.97%
-+14.69%
-82,580.30
++9.65%
++10.61%
+82,507.19
 Compare
 
 Fund management
 
-DM Dhruv Muchhal Jun 2023 - Present View details
+CS Chirag Setalvad Jun 2014 - Present View details
 
 Education
-Mr. Dhruv has done B.Com, CA and CFA
+
+Mr. Setalvad is a B. Sc and MBA from University of North Carolina.
+
 Experience
-Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells
+
+Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.
+
 Also manages these schemes
+
+HDFC Mid Cap Fund Direct Growth
+H SIF Equity Ex Top 100 Long Short Fund Direct Growth
+HDFC Small Cap Fund Direct Growth
+HDFC Retirement Fund Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Debt Plan Direct Growth
+HDFC Children's Fund Direct Plan
+
+GA Gopal Agrawal Sep 2026 - Present View details
+
+Education
+
+Mr.Agrawal is a B.E and MBM.
+
+Experience
+
+Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.
+
+Also manages these schemes
+
 HDFC Flexi Cap Direct Plan Growth
 HDFC Value Fund Direct Plan Growth
 HDFC Ultra Short to Short Term Fund Direct Growth
@@ -554,6 +596,8 @@ HDFC Aggressive Hybrid Fund Direct Plan Growth
 HDFC Short Term Fund Direct Plan Growth
 HDFC ELSS Tax Saver Fund Direct Plan Growth
 HDFC Large Cap Fund Direct Growth
+H SIF Hybrid Long Short Fund Direct Growth
+H SIF Equity Ex Top 100 Long Short Fund Direct Growth
 HDFC Credit Risk Fund Direct Growth
 HDFC Banking and PSU Debt Fund Direct Growth
 HDFC Arbitrage Fund Direct Growth
@@ -561,8 +605,11 @@ HDFC Large & Mid Cap Fund Direct Growth
 HDFC Small Cap Fund Direct Growth
 HDFC Ultra Short Term Fund Direct Growth
 HDFC Liquid Direct Plan Growth
-HDFC Overnight Fund Direct Growth
 HDFC Money Market Fund Direct Growth
+HDFC Retirement Fund Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Debt Plan Direct Growth
+HDFC Dividend Yield Fund Direct Growth
 HDFC Housing Opportunities Fund Direct Growth
 HDFC Banking & Financial Services Fund Direct Growth
 HDFC Multi Cap Fund Direct Growth
@@ -578,23 +625,62 @@ HDFC Manufacturing Fund Direct Growth
 HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 
-CS Chirag Setalvad Jun 2014 - Present View details
+HB Harish Bihani Dec 2026 - Present View details
 
 Education
-Mr. Setalvad is a B. Sc and MBA from University of North Carolina.
+
+Mr. Bihani has done MBA in Finance
+
 Experience
-Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.
+
+Prior to joining HDFC Mutual Fund, he has worked with Kotak Mutual Fund, ICICI Prudential Mutual Fund, SBI Mutual Fund, Kotak Instituitional Equities, CIMB Securities, RBS Equities India Pvt. Ltd., Indiabulls Securities Ltd. and Reliance Equities International Pvt. Ltd.
+
 Also manages these schemes
-HDFC Mid Cap Fund Direct Growth
+
 HDFC Small Cap Fund Direct Growth
-HDFC Retirement Fund Equity Plan Direct Growth
-HDFC Retirement Fund Hybrid Equity Plan Direct Growth
-HDFC Retirement Fund Hybrid Debt Plan Direct Growth
-HDFC Children's Fund Direct Plan
+
+BK Bhagyesh Kagalkar Aug 2026 - Present View details
+
+Education
+
+Mr. Kagalkar is a B.E. (Production) and MMS (Finance)
+
+Experience
+
+Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.
+
+Also manages these schemes
+
+HDFC Flexi Cap Direct Plan Growth
+HDFC Focused Fund Direct Growth
+HDFC Infrastructure Fund Direct Growth
+HDFC Conservative Hybrid Fund Direct Growth
+HDFC Mid Cap Fund Direct Growth
+HDFC Equity Savings Direct Plan Growth
+HDFC Multi Asset Allocation Fund Direct Growth
+HDFC Aggressive Hybrid Fund Direct Plan Growth
+HDFC Large Cap Fund Direct Growth
+HDFC Large & Mid Cap Fund Direct Growth
+HDFC Small Cap Fund Direct Growth
+HDFC Dividend Yield Fund Direct Growth
+HDFC Housing Opportunities Fund Direct Growth
+HDFC Multi Asset Active FoF Direct Growth
+HDFC Banking & Financial Services Fund Direct Growth
+HDFC Multi Cap Fund Direct Growth
+HDFC Business Cycle Fund Direct Growth
+HDFC MNC Fund Direct Growth
+HDFC Defence Fund Direct Growth
+HDFC Consumption Fund Direct Growth
+HDFC Transportation and Logistics Fund Direct Growth
+HDFC Technology Fund Direct Growth
+HDFC Pharma And Healthcare Fund Direct Growth
+HDFC Manufacturing Fund Direct Growth
+HDFC Innovation Fund Direct Growth
+HDFC Gold Silver Passive FoF Direct Growth
 
 About HDFC Small Cap Fund Direct Growth
 
-HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,86,237 Cr and the Latest NAV as of 30 Sep 2026 is ₹156.27.
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹155.08.
 The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ;
 
@@ -611,7 +697,7 @@ HDFC Mutual Fund
 Rank (total assets)
 #2 in India
 Total AUM
-₹9,86,236.84 Cr
+₹10,01,290.28 Cr
 Date of Incorporation
 10 Dec 1999
 Phone
@@ -674,14 +760,16 @@ Groww AMC
 PMS
 Bonds
 Credit
+US Stocks
 © 2016-
 2026
 Groww. All rights reserved.
 Version:
-8.0.4
+8.3.4
 Share Market
 Indices
 F&O
+US Stocks
 Mutual Funds
 ETFs
 Funds By Groww
@@ -689,45 +777,18 @@ Calculators
 IPO
 Miscellaneous
 Top Gainers Stocks
-52 Weeks High Stocks
-Tata Motors
-NHPC
-ITC
-Wipro
-BSE
-NTPC
-Top Losers Stocks
 52 Weeks Low Stocks
-IREDA
-State Bank of India
-Adani Power
-CDSL
-Cochin Shipyard
-SJVN
-Most Traded Stocks
+Oversold Stocks
+Top Losers Stocks
 Stocks Market Calender
-Tata Steel
-Tata Power
-Bharat Heavy Electricals
-Indian Oil Corporation
-HUDCO
-SAIL
-Stocks Feed
-Suzlon Energy
-Zomato (Eternal)
-Yes Bank
-Infosys
-NBCC
-IRCTC
-Share Market Live Update
-FII DII Activity
-IRFC
-Bharat Electronics
-HDFC Bank
-Vedanta
-Reliance Power
-Jaiprakash Power Ventures
 Stocks Sectors
+Most Traded Stocks
+Stocks Screener
+Intraday
+Stocks Feed
+Breakout Stocks
+52 Weeks High Stocks
+Overbought Stocks
 NIFTY 50
 NIFTY Midcap 100
 NIFTY 100
@@ -759,135 +820,69 @@ NIFTY Fin Service
 CAC Index
 Nifty Pvt Bank
 NIFTY Bank Options
-SBI Options
-Bajaj Finance Options
-Axis Bank Options
-Hindustan Unilever Options
-NIFTY Bank Futures
-Finnifty Futures
-ITC Futures
-ICICI Bank Futures
-Biocon Futures
-Indusind Bank Futures
+Finnifty Options
 Crude Oil Mini Future Price
 Gold Petal Future Price
 Silver Micro Future Price
 Nickel Future Price
 Natural Gas Mini MCX Option Chain
 Copper MCX Option Chain
-NIFTY 50 Options
-HDFC Bank Options
-Wipro Options
-DLF Options
-REC Options
-Yes Bank Futures
-Zomato Futures
-Ashok Leyland Futures
-HDFC Bank Futures
-UPL Futures
-Adani Enterprises Futures
+F&O Top Gainers
+NIFTY 50 Futures
 Gold Future Price
 Natural Gas Future Price
 Zinc Future Price
 Gold MCX Option Chain
 Gold Mini MCX Option Chain
 Commodities Expiry Calendar
-Bse Sensex Options
-Tata Steel Options
-NTPC Options
-Bajaj Auto Options
-Indusind Bank Options
-Tata Motors Futures
-Infosys Futures
-Asian Paints Futures
-Lupin Futures
-Cipla Futures
-IDFC First Bank Futures
+F&O Top Losers
+NIFTY Bank Futures
 Gold Mini Future Price
 Natural Gas Mini Future Price
 Copper Future Price
 Crude Oil MCX Option Chain
 Silver MCX Option Chain
-Finnifty Options
-Infosys Options
-Asian Paints Options
-Coal India Options
-Ashok Leyland Options
-Tata Steel Futures
-BSE Sensex Futures
-Wipro Futures
-DLF Futures
-Bajaj Finance Futures
-Piramal Enterprises Futures
+NIFTY 50 Options
+Finnifty Futures
 Gold Ten Future Price
 Silver Future Price
 Aluminium Future Price
 Crude Oil Mini MCX Option Chain
 Silver Mini MCX Option Chain
-Tata Motors Options
-ITC Options
-ICICI Bank Options
-Adani Enterprises Options
-NIFTY 50 Futures
-Coal India Futures
-Axis Bank Futures
-Vedanta Futures
-Reliance Industries Futures
-Hindustan Copper Futures
+Bse Sensex Options
 Crude Oil Future Price
 Gold Guinea Future Price
 Silver Mini Future Price
 Electricity Future Price
 Natural Gas MCX Option Chain
 Zinc MCX Option Chain
-MF Screener
-Debt Mutual Funds
-Best Multicap Mutual funds
-Best Contra Mutual funds
-Best Conservative Hybrid Mutual funds
-SBI Contra Fund
-Nippon India Nifty 500 Momentum 50 Index Fund
-HDFC Balanced Advantage Fund
-Quant Mid Cap Fund
-Bank of India Small Cap Fund
-Quant Multi Asset Fund
-Nippon India
-TATA
-Bandhan
-Edelweiss
-HSBC
-Union
-Quantum
-Shriram
-Compare Mutual Funds
-Best Debt Mutual funds
-Best Large Cap Mutual funds
-Best Value Oriented Mutual funds
-Parag Parikh Flexi Cap Fund
-HDFC Mid Cap Opportunities Fund
-Motilal Oswal Nifty India Defence Index Fund
-ICICI Prudential India Opportunities Fund
+NVIDIA
+Tesla
+Take-Two Interactive Software
+Meta Platforms
+Apple
+Amazon
+Advanced Micro Devices
+Taiwan Semiconductor Manufacturing
+Anthropic
+Gold.com
+Berkshire Hathaway Class B
+JPMorgan Chase & Co
+SpaceX
+Micron Technology
+Invesco QQQ
+Bloom Energy
+Microsoft
+Google
+Sandisk
+Nike
+NFO
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+HDFC Flexi Cap Fund
 Kotak Small Cap Fund
-Canara Robeco Bluechip Equity Fund
-GrowwMF
-Motilal Oswal
-Aditya Birla
-Axis
-Bank of India
-Bajaj Finserv
-Helios
-ITI
-Trust
-MF Knowledge Centre
-Best Equity Mutual funds
-Best Small Cap Mutual funds
-Best Arbitrage Mutual funds
-Motilal Oswal Midcap Fund
-SBI Small Cap Fund
-HDFC Small Cap Fund
-Kotak Multicap Fund
-ICICI Prudential Infrastructure Fund
-Bandhan Nifty Alpha 50 Index Fund
 SBI
 Quant
 Mirae Asset
@@ -897,16 +892,13 @@ Mahindra Manulife
 Sundaram
 Samco
 Taurus
-Mutual Fund Houses
-Best Hybrid Mutual funds
-Best ELSS Mutual funds
-Best Dividend Yield Mutual funds
-Nippon India Small Cap Fund
-HDFC Flexi Cap Fund
-Tata Small Cap Fund
-Tata Ethical Fund
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+Motilal Oswal Nifty India Defence Index Fund
 Mirae Asset ELSS Tax Saver Fund
-Quant Infrastructure Fund
 HDFC
 PPFAS
 UTI
@@ -915,16 +907,13 @@ Zerodha
 Invesco
 Navi
 PGIM
-Mutual Funds Categories
-Best MidCap Mutual funds
-Best Sectoral Mutual funds
-Best Aggressive Hybrid Mutual funds
-Quant Small Cap Fund
-SBI Magnum Children's Benefit Fund
-UTI Nifty 50 Index Fund
-JM Flexicap Fund
-HSBC Small Cap Fund
-Franklin India Multi Cap Fund
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+Tata Small Cap Fund
+Canara Robeco Bluechip Equity Fund
 ICICI Prudential
 LIC
 Canara Robeco
@@ -933,6 +922,36 @@ Franklin Templeton
 NJ
 JM
 360 One
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Nippon India Small Cap Fund
+ICICI Prudential India Opportunities Fund
+Quant Infrastructure Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Mutual Fund Houses
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+HDFC Mid Cap Opportunities Fund
+Tata Ethical Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
 International
 Silver
 Midcap
@@ -952,29 +971,41 @@ Groww
 Gold
 Sensex
 Defence
-Groww Arbitrage Fund
-Groww ELSS Tax Saver Fund
-Groww Banking & Financial Services Fund
-Groww Gold ETF FOF
-Groww Gold ETF
-Groww Short Duration Fund
-Groww Aggressive Hybrid Fund
-Groww Nifty Smallcap 250 Index Fund
-Groww Multicap Fund
-Groww Nifty India Defence ETF
-Groww Liquid Fund
-Groww Dynamic Bond Fund
-Groww Nifty Non Cyclical Consumer Index Fund
-Groww Nifty India Railways PSU Index Fund
-Groww Nifty India Railways ETF
 Groww Large Cap Fund
-Groww Overnight Fund
-Groww Nifty EV & New Age Automotive ETF FoF
-Groww Nifty 200 ETF FoF
+Groww Short Term Fund
+Groww Nifty 200 ETF FOF
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty PSU Bank Fund
+Groww Gilt Fund
+Groww Multi Asset Allocation Fund
 Groww Value Fund
+Groww Liquid Fund
+Groww Nifty 500 Momentum 50 ETF FOF
+Groww Multicap Fund
+Groww Nifty Smallcap 250 Momentum Quality 100 Index Fund
+Groww Silver ETF FOF
+Groww Nifty Capital Markets ETF FoF
 Groww Nifty Total Market Index Fund
-Groww Nifty India Defence ETF FoF
-Groww Silver ETF
+Groww Overnight Fund
+Groww Nifty Private Bank Index Fund
+Groww Nifty Next 50 Index Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww BSE Power ETF FOF
+Groww Multi Asset Omni FoF
+Groww Aggressive Hybrid Fund
+Groww Dynamic Term Fund
+Groww Arbitrage Fund
+Groww Money Market Fund
+Groww Nifty India Defence ETF FOF
+Groww Nifty India Internet ETF FoF
+Groww Nifty Midcap 150 Index Fund
+Groww ELSS Tax Saver Fund
+Groww Nifty EV New Age Automotive ETF FOF
+Groww Banking & Financial Services Fund
+Groww Small Cap Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty 50 Index Fund
+Groww BSE Hospitals ETF FoF
 SIP Calculator
 Brokerage Calculator
 RD Calculator
@@ -989,6 +1020,7 @@ SWP Calculator
 Stock Average Calculator
 EPF Calculator
 TDS Calculator
+MTF Calculator
 MF Calculator
 SSY Calculator
 Income Tax Calculator
@@ -1007,20 +1039,15 @@ Closed IPOs
 SME IPOs
 IPO Subscription Status
 IPO Allotment Status
-NFO
-Pricing
-Trust & Safety
-Groww Digest
-Minor Demat Account
-Intraday
+Corporate Bonds
 Blog
 Investor Relations
 Invest in Gold
-Corporate Bonds
+HUF Demat Account
 Media & Press
 Gold Rates
 Invest in Silver
-HUF Demat Account
+Bonds IPO
 Careers
 Silver Rates
 Sitemap
@@ -1028,7 +1055,10 @@ About Us
 Help & Support
 Glossary
 NRI Demat Account
-Show More
+Pricing
+Trust & Safety
+Groww Digest
+Minor Demat Account
 Others:
 NSE
 BSE
@@ -1107,109 +1137,112 @@ Others
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 1 year | ₹60,000 | ₹60,244 | +0.41% | |
-| 3 years | ₹1,80,000 | ₹1,90,924 | +6.07% | |
-| 5 years | ₹3,00,000 | ₹4,05,295 | +35.10% | |
-| 10 years | ₹6,00,000 | ₹14,92,143 | +148.69% |
+| 1 year | ₹60,000 | ₹60,504 | +0.84% | |
+| 3 years | ₹1,80,000 | ₹1,85,435 | +3.02% | |
+| 5 years | ₹3,00,000 | ₹3,89,796 | +29.93% | |
+| 10 years | ₹6,00,000 | ₹14,28,517 | +138.09% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
-| Repo | Unspecified | Repo | 10.25% |
-| Firstsource Solutions Ltd | Industrials | Equity | 3.71% |
-| Aster DM Healthcare Ltd | Healthcare | Equity | 3.56% |
-| Gabriel India Ltd | Consumer Discretionary | Equity | 3.25% |
-| eClerx Services Ltd | Technology | Equity | 3.09% |
-| Bank Of Baroda | Financial | Equity | 2.67% |
-| Indian Bank | Financial | Equity | 2.08% |
-| Krishna Institute Of Medical Sciences Ltd | Healthcare | Equity | 2.01% |
-| Eris Lifesciences Ltd | Healthcare | Equity | 2.00% |
-| Apar Industries Ltd | Diversified | Equity | 1.90% |
-| Pearl Global Industries Ltd | Consumer Discretionary | Equity | 1.77% |
-| The Federal Bank Ltd | Financial | Equity | 1.77% |
-| Sudarshan Chemical Industries Ltd | Materials | Equity | 1.75% |
-| Home First Finance Company India Ltd | Financial | Equity | 1.69% |
-| Vijaya Diagnostic Centre Ltd | Healthcare | Equity | 1.67% |
-| PVR Ltd | Consumer Discretionary | Equity | 1.66% |
-| Chalet Hotels Ltd | Consumer Discretionary | Equity | 1.63% |
-| Kalpataru Power Transmission Ltd | Industrials | Equity | 1.55% |
-| City Union Bank Ltd | Financial | Equity | 1.46% |
-| Suprajit Engineering Ltd | Consumer Discretionary | Equity | 1.42% |
-| The Great Eastern Shipping Company Ltd | Energy & Utilities | Equity | 1.41% |
-| Sonata Software Ltd | Technology | Equity | 1.40% |
+| Repo | Unspecified | Repo | 8.99% |
+| Firstsource Solutions Ltd | Industrials | Equity | 4.00% |
+| Aster DM Healthcare Ltd | Healthcare | Equity | 3.70% |
+| Gabriel India Ltd | Consumer Discretionary | Equity | 3.41% |
+| Bank Of Baroda | Financial | Equity | 3.25% |
+| eClerx Services Ltd | Technology | Equity | 2.42% |
+| PVR Ltd | Consumer Discretionary | Equity | 2.32% |
+| Indian Bank | Financial | Equity | 2.28% |
+| Pearl Global Industries Ltd | Consumer Discretionary | Equity | 2.28% |
+| Krishna Institute Of Medical Sciences Ltd | Healthcare | Equity | 2.13% |
+| Eris Lifesciences Ltd | Healthcare | Equity | 2.07% |
+| The Federal Bank Ltd | Financial | Equity | 1.92% |
+| Vijaya Diagnostic Centre Ltd | Healthcare | Equity | 1.78% |
+| Home First Finance Company India Ltd | Financial | Equity | 1.74% |
+| The Great Eastern Shipping Company Ltd | Energy & Utilities | Equity | 1.73% |
+| Chalet Hotels Ltd | Consumer Discretionary | Equity | 1.66% |
+| Apar Industries Ltd | Industrials | Equity | 1.54% |
+| Sudarshan Chemical Industries Ltd | Materials | Equity | 1.54% |
+| Kalpataru Power Transmission Ltd | Industrials | Equity | 1.51% |
+| City Union Bank Ltd | Financial | Equity | 1.50% |
+| Timken India Ltd | Industrials | Equity | 1.34% |
+| Suprajit Engineering Ltd | Consumer Discretionary | Equity | 1.33% |
+| Godrej Consumer Products Ltd | Consumer Staples | Equity | 1.33% |
 | Power Mech Projects Ltd | Industrials | Equity | 1.32% |
-| Akzo Nobel India Ltd | Materials | Equity | 1.32% |
-| Timken India Ltd | Industrials | Equity | 1.31% |
-| Vardhman Textiles Ltd | Consumer Discretionary | Equity | 1.28% |
-| Dodla Dairy Ltd | Consumer Staples | Equity | 1.28% |
-| Godrej Consumer Products Ltd | Consumer Staples | Equity | 1.27% |
-| Aditya Vision Ltd | Consumer Discretionary | Equity | 1.26% |
-| Blue Dart Express Ltd | Industrials | Equity | 1.22% |
-| Equitas Small Finance Bank Ltd | Financial | Equity | 1.20% |
-| Redington Ltd | Technology | Equity | 1.16% |
-| LG Balakrishnan & Brothers Ltd | Industrials | Equity | 1.12% |
-| Fiem Industries Ltd | Consumer Discretionary | Equity | 1.10% |
-| JK Tyre & Industries Ltd | Consumer Discretionary | Equity | 1.09% |
-| Fortis Healthcare Ltd | Healthcare | Equity | 1.08% |
-| Vishal Mega Mart Ltd. | Consumer Staples | Equity | 1.08% |
-| Voltamp Transformers Ltd | Industrials | Equity | 1.05% |
-| VRL Logistics Ltd | Industrials | Equity | 1.04% |
-| Indigo Paints Ltd | Materials | Equity | 1.03% |
-| Mahindra CIE Automotive Ltd | Consumer Discretionary | Equity | 1.01% |
-| Sharda Cropchem Ltd | Materials | Equity | 1.00% |
-| Transport Corporation Of India Ltd | Industrials | Equity | 0.99% |
-| NRB Bearings Ltd | Industrials | Equity | 0.97% |
-| Zensar Technologies Ltd | Technology | Equity | 0.93% |
-| Shoppers Stop Ltd | Consumer Discretionary | Equity | 0.92% |
-| Lumax Industries Ltd | Consumer Discretionary | Equity | 0.90% |
-| Tega Industries Ltd | Industrials | Equity | 0.88% |
-| UTI Asset Management Company Ltd | Financial | Equity | 0.87% |
-| Kirloskar Ferrous Industries Ltd | Materials | Equity | 0.85% |
-| Chambal Fertilisers & Chemicals Ltd | Materials | Equity | 0.84% |
-| SKF India (Industrial) Ltd | Industrials | Equity | 0.79% |
-| Tata Steel Ltd | Materials | Equity | 0.68% |
-| Mastek Ltd | Technology | Equity | 0.66% |
-| Unichem Laboratories Ltd | Healthcare | Equity | 0.66% |
-| Redtape Ltd | Consumer Discretionary | Equity | 0.66% |
+| Dodla Dairy Ltd | Consumer Staples | Equity | 1.31% |
+| Akzo Nobel India Ltd | Materials | Equity | 1.26% |
+| Aditya Vision Ltd | Consumer Discretionary | Equity | 1.21% |
+| Vardhman Textiles Ltd | Consumer Discretionary | Equity | 1.21% |
+| Blue Dart Express Ltd | Industrials | Equity | 1.20% |
+| Fiem Industries Ltd | Consumer Discretionary | Equity | 1.16% |
+| Zensar Technologies Ltd | Technology | Equity | 1.13% |
+| JK Tyre & Industries Ltd | Consumer Discretionary | Equity | 1.12% |
+| Sonata Software Ltd | Technology | Equity | 1.12% |
+| Redington Ltd | Technology | Equity | 1.09% |
+| LG Balakrishnan & Brothers Ltd | Consumer Discretionary | Equity | 1.08% |
+| UTI Asset Management Company Ltd | Financial | Equity | 1.05% |
+| Mahindra CIE Automotive Ltd | Consumer Discretionary | Equity | 1.04% |
+| Vishal Mega Mart Ltd. | Consumer Discretionary | Equity | 1.00% |
+| NRB Bearings Ltd | Industrials | Equity | 0.99% |
+| VRL Logistics Ltd | Industrials | Equity | 0.97% |
+| Voltamp Transformers Ltd | Industrials | Equity | 0.96% |
+| Shoppers Stop Ltd | Consumer Discretionary | Equity | 0.95% |
+| Indigo Paints Ltd | Materials | Equity | 0.93% |
+| Sharda Cropchem Ltd | Materials | Equity | 0.91% |
+| Tega Industries Ltd | Industrials | Equity | 0.91% |
+| Fortis Healthcare Ltd | Healthcare | Equity | 0.90% |
+| Equitas Small Finance Bank Ltd | Financial | Equity | 0.87% |
+| Lumax Industries Ltd | Consumer Discretionary | Equity | 0.85% |
+| Usha Martin Ltd | Materials | Equity | 0.85% |
+| Transport Corporation Of India Ltd | Industrials | Equity | 0.80% |
+| Chambal Fertilisers & Chemicals Ltd | Materials | Equity | 0.77% |
+| DHFL VYSYA HOUSING FINANCE LIMITED EQ | Financial | Equity | 0.77% |
+| Kirloskar Ferrous Industries Ltd | Materials | Equity | 0.74% |
+| SKF India (Industrial) Ltd | Industrials | Equity | 0.68% |
+| GMM Pfaudler Ltd | Industrials | Equity | 0.68% |
+| Tata Steel Ltd | Materials | Equity | 0.63% |
 | The Anup Engineering Ltd | Industrials | Equity | 0.63% |
-| DHFL VYSYA HOUSING FINANCE LIMITED EQ | Financial | Equity | 0.63% |
-| Bajaj Consumer Care Ltd | Consumer Staples | Equity | 0.59% |
-| PNC Infratech Ltd | Industrials | Equity | 0.59% |
-| Wakefit Innovations Ltd. | Consumer Discretionary | Equity | 0.56% |
-| GMM Pfaudler Ltd | Industrials | Equity | 0.53% |
-| Bajaj Electricals Ltd | Consumer Discretionary | Equity | 0.49% |
-| KEC International Ltd | Diversified | Equity | 0.49% |
-| Gateway Distriparks Ltd | Industrials | Equity | 0.43% |
-| GNA Axles Ltd | Consumer Discretionary | Equity | 0.42% |
-| Ion Exchange (India) Ltd | Industrials | Equity | 0.42% |
-| SKF India Ltd | Industrials | Equity | 0.41% |
-| Kei Industries Ltd | Industrials | Equity | 0.41% |
-| Awfis Space Solutions Ltd. | Industrials | Equity | 0.41% |
-| La Opala RG Ltd | Consumer Discretionary | Equity | 0.38% |
-| Insecticides (India) Ltd | Materials | Equity | 0.38% |
-| Vesuvius India Ltd | Industrials | Equity | 0.38% |
-| Vedant Fashions Ltd | Consumer Discretionary | Equity | 0.37% |
-| Gujarat Pipavav Port Ltd | Industrials | Equity | 0.35% |
-| IFGL Refractories Ltd | Industrials | Equity | 0.33% |
-| G R Infraprojects Ltd | Industrials | Equity | 0.31% |
-| Jupiter Life Line Hospitals Ltd. | Healthcare | Equity | 0.30% |
-| Emami Ltd | Consumer Staples | Equity | 0.29% |
-| DB Corp Ltd | Industrials | Equity | 0.22% |
-| Goodyear India Ltd | Consumer Discretionary | Equity | 0.22% |
-| Sula Vineyards Ltd | Consumer Staples | Equity | 0.21% |
-| Brainbees Solutions Ltd. | Consumer Discretionary | Equity | 0.20% |
-| BEML Ltd | Industrials | Equity | 0.19% |
-| Carborundum Universal Ltd | Materials | Equity | 0.17% |
-| Net Current Assets | Unspecified | Net Current Assets | 0.11% |
-| TCI Express Ltd | Industrials | Equity | 0.06% |
+| Vedant Fashions Ltd | Consumer Discretionary | Equity | 0.59% |
+| Unichem Laboratories Ltd | Healthcare | Equity | 0.58% |
+| Redtape Ltd | Consumer Discretionary | Equity | 0.57% |
+| Mastek Ltd | Technology | Equity | 0.56% |
+| Wakefit Innovations Ltd. | Consumer Discretionary | Equity | 0.54% |
+| Bajaj Consumer Care Ltd | Consumer Staples | Equity | 0.48% |
+| Gateway Distriparks Ltd | Industrials | Equity | 0.44% |
+| Bajaj Electricals Ltd | Consumer Discretionary | Equity | 0.43% |
+| Awfis Space Solutions Ltd. | Industrials | Equity | 0.43% |
+| Paras Healthcare Ltd. | Healthcare | Equity | 0.42% |
+| GNA Axles Ltd | Consumer Discretionary | Equity | 0.41% |
+| PNC Infratech Ltd | Industrials | Equity | 0.39% |
+| SKF India Ltd | Industrials | Equity | 0.39% |
+| Jupiter Life Line Hospitals Ltd. | Healthcare | Equity | 0.37% |
+| Gujarat Pipavav Port Ltd | Industrials | Equity | 0.37% |
+| Vesuvius India Ltd | Industrials | Equity | 0.36% |
+| KEC International Ltd | Industrials | Equity | 0.36% |
+| Insecticides (India) Ltd | Materials | Equity | 0.36% |
+| Emami Ltd | Consumer Staples | Equity | 0.35% |
+| La Opala RG Ltd | Consumer Discretionary | Equity | 0.35% |
+| Ion Exchange (India) Ltd | Industrials | Equity | 0.33% |
+| IFGL Refractories Ltd | Industrials | Equity | 0.28% |
+| Kei Industries Ltd | Industrials | Equity | 0.28% |
+| G R Infraprojects Ltd | Industrials | Equity | 0.27% |
+| BEML Ltd | Industrials | Equity | 0.24% |
+| Goodyear India Ltd | Consumer Discretionary | Equity | 0.21% |
+| Sula Vineyards Ltd | Consumer Staples | Equity | 0.20% |
+| Triveni Turbine Ltd | Industrials | Equity | 0.17% |
+| DB Corp Ltd | Industrials | Equity | 0.17% |
+| Carborundum Universal Ltd | Materials | Equity | 0.16% |
+| Finolex Cables Ltd | Industrials | Equity | 0.12% |
+| TCI Express Ltd | Industrials | Equity | 0.04% |
+| Net Payables | Unspecified | Net Payables | -0.08% |
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +10.0% | +14.1% | +17.3% | +18.1% |
-| Category average (Equity Small Cap) | +16.8% | +16.4% | +17.8% | +20.4% |
-| Rank (Equity Small Cap) | 34 | 18 | 6 | -- |
+| Fund returns | +6.6% | +13.7% | +18.1% | +17.7% |
+| Category average (Equity Small Cap) | +11.8% | +15.8% | +18.8% | +19.9% |
+| Rank (Equity Small Cap) | 35 | 19 | 7 | -- |
 | Name | 1Y | 3Y | Fund Size(Cr) | |
 |---|---|---|---|---|
-ITI Small Cap Fund Direct Growth | +22.17% | +23.65% | 3,602.84 | |
-Bandhan Small Cap Fund Direct Growth | +12.63% | +23.60% | 34,176.02 | |
-Invesco India Small Cap Fund Direct Growth | +15.89% | +21.91% | 15,744.40 | |
-Sundaram Small Cap Fund Direct Growth | +15.94% | +16.10% | 4,155.35 | |
-Nippon India Small Cap Fund Direct Growth | +9.97% | +14.69% | 82,580.30 | |
+Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +26.92% | +20.76% | 19,297.84 |
+Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +24.82% | +18.87% | 3,936.31 |
+Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +9.45% | +17.36% | 38,707.51 |
+Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +11.98% | +11.31% | 35,265.52 |
+Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +9.65% | +10.61% | 82,507.19 |
 | Compare |
