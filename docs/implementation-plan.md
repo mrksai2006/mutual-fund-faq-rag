@@ -83,7 +83,7 @@ gantt
 - [ ] `uvicorn src.api.main:app --reload` starts without errors
 - [ ] All directories exist; imports resolve
 - [ ] Scheme YAML lists all 5 schemes from [Problem Statement §1](./problemStatement.md#1-corpus-definition)
-- [ ] `GROQ_API_KEY` loaded from `.env`; settings expose `groq_model` default (`llama-3.3-70b-versatile`)
+- [ ] `GROQ_API_KEY` loaded from `.env`; settings expose `groq_model` default (`openai/gpt-oss-120b`)
 
 ---
 
@@ -412,7 +412,7 @@ Map query keywords to `page_or_section` using a lightweight rules table. When a 
     - Performance calc: *returns if I*, *CAGR*, *how much will I earn*, *predict*
     - PII: PAN regex, Aadhaar, email, phone patterns
   - Return intent: `factual` | `advisory` | `comparative` | `performance` | `pii` | `out_of_scope`
-  - **Optional Groq layer:** for ambiguous inputs, call `llama-3.1-8b-instant` via `groq_client.py` with a short classification prompt
+  - **Optional Groq layer:** for ambiguous inputs, call `qwen/qwen3.8-27b` via `groq_client.py` with a short classification prompt
 - [ ] Implement `src/generation/refusal.py`:
   - Template responses per intent category
   - Always include one educational citation (https://groww.in/p/mutual-funds)
@@ -463,7 +463,7 @@ Map query keywords to `page_or_section` using a lightweight rules table. When a 
   - Handle 429 rate limits with one backoff retry
 - [ ] Implement `src/generation/generator.py`:
   - System prompt: context-only, max 3 sentences, no advice, no comparisons
-  - Pass retrieved chunks + metadata to **Groq** (`GROQ_MODEL`, default `llama-3.3-70b-versatile`)
+  - Pass retrieved chunks + metadata to **Groq** (`GROQ_MODEL`, default `openai/gpt-oss-120b`)
   - Low temperature (0–0.2) via `GROQ_TEMPERATURE`
   - Bind citation to highest-confidence chunk's `source_url`
   - **Performance queries:** bypass Groq; return one sentence + Groww scheme page link only
@@ -761,7 +761,7 @@ flowchart TD
 | GitHub Actions ingest fails silently | 7 | Stale answers | Fail workflow on empty fetch or low chunk count; monitor workflow badge / issue alerts |
 | Groww rate-limits CI egress IP | 7 | Missed daily refresh | Respectful fetch delays in `fetcher.py`; retry with backoff; manual `workflow_dispatch` fallback |
 | LLM hallucinates despite context | 5 | Compliance failure | Strict Groq prompt + low temperature + validator + citation binding; fallback to Groww scheme page |
-| Classifier false negatives on advisory queries | 4, 5 | Advice leakage | Expand rule set; add eval cases; use Groq (`llama-3.1-8b-instant`) for ambiguous inputs only |
+| Classifier false negatives on advisory queries | 4, 5 | Advice leakage | Expand rule set; add eval cases; use Groq (`qwen/qwen3.8-27b`) for ambiguous inputs only |
 | Statement download not on Groww page | 2, 5 | Incomplete answers | Link to Groww scheme page or refuse with scope message |
 | Groq rate limits (429) | 5, 6 | Failed requests | Single backoff retry; Groww scheme-page fallback; keep `max_tokens` ≤ 256 |
 | Groww page JS-rendered — empty static fetch | 2 | Empty corpus | Use Playwright for ingest snapshot |

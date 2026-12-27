@@ -278,7 +278,7 @@ sequenceDiagram
 
 ### 6.2 Generation
 
-The generator calls **Groq** (`llama-3.3-70b-versatile` by default) under a **strict system prompt** that:
+The generator calls **Groq** (`openai/gpt-oss-120b` by default) under a **strict system prompt** that:
 
 - Restricts answers to provided context only (no parametric knowledge).
 - Limits output to **3 sentences maximum**.
@@ -332,7 +332,7 @@ Classification runs **before** retrieval to avoid retrieving context that might 
 |--------|------|------|
 | **Rule-based + keywords** | Fast, deterministic, no extra model | May miss paraphrases |
 | **Small LLM classifier** | Better paraphrase handling via Groq | Adds latency; use only for ambiguous cases |
-| **Hybrid (recommended)** | Rules for high-confidence advisory patterns; Groq (`llama-3.1-8b-instant`) for ambiguous cases | Slightly more complex |
+| **Hybrid (recommended)** | Rules for high-confidence advisory patterns; Groq (`qwen/qwen3.8-27b`) for ambiguous cases | Slightly more complex |
 
 **High-confidence refusal patterns (rule-based):**
 
@@ -469,9 +469,9 @@ Groq is the **sole LLM provider** for this project. It powers answer generation 
 
 | Use case | Recommended Groq model | Notes |
 |----------|------------------------|-------|
-| **Answer generation** | `llama-3.3-70b-versatile` | Primary model; grounded factual summarization |
-| **Fast fallback / retry** | `llama-3.1-8b-instant` | Lower latency on validator retry or simple queries |
-| **Ambiguous classification** (optional) | `llama-3.1-8b-instant` | Hybrid classifier only; rule-based layer runs first |
+| **Answer generation** | `openai/gpt-oss-120b` | Primary model; grounded factual summarization |
+| **Fast fallback / retry** | `qwen/qwen3.8-27b` | Lower latency on validator retry or simple queries (preview model) |
+| **Ambiguous classification** (optional) | `qwen/qwen3.8-27b` | Hybrid classifier only; rule-based layer runs first |
 
 **Client:** Official [`groq`](https://github.com/groq/groq-python) Python SDK.
 
@@ -479,8 +479,8 @@ Groq is the **sole LLM provider** for this project. It powers answer generation 
 
 ```bash
 GROQ_API_KEY=gsk_...
-GROQ_MODEL=llama-3.3-70b-versatile
-GROQ_MODEL_FAST=llama-3.1-8b-instant   # optional fallback / classifier
+GROQ_MODEL=openai/gpt-oss-120b
+GROQ_MODEL_FAST=qwen/qwen3.8-27b   # optional fallback / classifier
 GROQ_MAX_TOKENS=256
 GROQ_TEMPERATURE=0.1
 ```

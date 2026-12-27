@@ -1,4 +1,4 @@
-"""Client-side rate limiting for Groq openai/gpt-oss-120b quotas."""
+"""Client-side rate limiting for Groq free-tier quotas (openai/gpt-oss-120b primary)."""
 
 from __future__ import annotations
 

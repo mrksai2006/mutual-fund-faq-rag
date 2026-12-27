@@ -176,7 +176,7 @@ See [`.env.example`](.env.example). Main ones:
 | `GROQ_MODEL_FAST` | No | `qwen/qwen3.8-27b` | Strict-retry / classifier model |
 | `EMBEDDING_MODEL` | No | `BAAI/bge-small-en-v1.5` | Local embedding model |
 | `CHROMA_PERSIST_DIR` | No | `data/index` | Vector store path |
-| `GROQ_RPM` / `GROQ_RPD` / `GROQ_TPM` / `GROQ_TPD` | No | free-tier defaults | Rate-limit guards |
+| `GROQ_RPM` / `GROQ_RPD` / `GROQ_TPM` / `GROQ_TPD` | No | 10 / 100 / 8K / 200K (free tier) | Rate-limit guards |
 
 ## License
 

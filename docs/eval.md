@@ -551,7 +551,7 @@ After each eval run, save a summary to `reports/eval_YYYYMMDD.md`:
 
 ## Environment
 - Corpus document date: YYYY-MM-DD
-- Groq model: llama-3.3-70b-versatile
+- Groq model: openai/gpt-oss-120b
 - Index chunks: N
 
 ## Results

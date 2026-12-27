@@ -61,7 +61,7 @@ Edge cases for intent detection before retrieval ([Phase 4](./implementation-pla
 | CLS-03 | 4 | "What is the expense ratio and is it worth it?" | Refusal — mixed factual + advisory; refuse entire query | P0 |
 | CLS-04 | 4 | "Is the expense ratio too high?" | Refusal — subjective opinion on a fact | P1 |
 
-**Mitigation:** Rule patterns for *good fund*, *worth it*, *should I*, *why buy*. Optional Groq classifier for paraphrases Groq (`llama-3.1-8b-instant`).
+**Mitigation:** Rule patterns for *good fund*, *worth it*, *should I*, *why buy*. Optional Groq classifier for paraphrases Groq (`qwen/qwen3.8-27b`).
 
 ### 2.2 Comparative queries
 

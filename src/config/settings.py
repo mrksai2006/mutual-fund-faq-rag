@@ -26,9 +26,9 @@ class Settings(BaseSettings):
     groq_generation_max_tokens: int = 128
     groq_temperature: float = 0.1
 
-    # openai/gpt-oss-120b quotas (Groq console defaults)
-    groq_rpm: int = 30
-    groq_rpd: int = 1000
+    # openai/gpt-oss-120b free-tier limits (https://console.groq.com/docs/rate-limits)
+    groq_rpm: int = 10
+    groq_rpd: int = 100
     groq_tpm: int = 8000
     groq_tpd: int = 200_000
     groq_rate_limit_max_wait: float = 65.0
