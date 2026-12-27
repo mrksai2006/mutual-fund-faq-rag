@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 import pytest
 
 from src.ingestion.indexer import collection_count, index_chunks, rebuild_index
@@ -60,43 +62,43 @@ def test_route_section_fund_house_not_faq() -> None:
 
 
 @pytest.mark.parametrize(
-    ("query", "expected_scheme_id", "expected_section", "expected_snippet"),
+    ("query", "expected_scheme_id", "expected_section", "expected_pattern"),
     [
         (
             "What is the expense ratio of HDFC Large Cap Fund Direct Growth?",
             "hdfc-large-cap-fund-direct-growth",
             "Fund overview",
-            "1.03%",
+            r"Expense ratio\s+\d+(?:\.\d+)?%",
         ),
         (
             "HDFC Mid Cap minimum SIP amount",
             "hdfc-mid-cap-fund-direct-growth",
             "Minimum investments",
-            "₹100",
+            r"Min\. for SIP\s+₹[\d,]+",
         ),
         (
             "exit load on HDFC Gold ETF FoF",
             "hdfc-gold-etf-fund-of-fund-direct-plan-growth",
             "Exit load, stamp duty and tax",
-            "15 days",
+            r"Exit load of 1%,? if redeemed within \d+ days",
         ),
         (
             "ELSS lock-in period HDFC Tax Saver",
             "hdfc-elss-tax-saver-fund-direct-plan-growth",
             "ELSS lock-in",
-            "3Y Lock-in",
+            r"\dY Lock-in",
         ),
         (
             "benchmark for HDFC Small Cap Fund",
             "hdfc-small-cap-fund-direct-growth",
             "Investment objective and benchmark",
-            "BSE 250 SmallCap",
+            r"BSE 250 SmallCap Total Return Index",
         ),
         (
             "What is the exit load on HDFC ELSS?",
             "hdfc-elss-tax-saver-fund-direct-plan-growth",
             "Exit load, stamp duty and tax",
-            "Nil",
+            r"Exit load\s+Nil",
         ),
     ],
 )
@@ -105,14 +107,19 @@ def test_retriever_manual_queries(
     query: str,
     expected_scheme_id: str,
     expected_section: str,
-    expected_snippet: str,
+    expected_pattern: str,
 ) -> None:
+    """Retrieval smoke test: routing (scheme + section) and that the fact is present.
+
+    Patterns intentionally match the shape of the fact rather than a snapshot value,
+    because the daily ingest refreshes live Groww data (e.g. expense ratios drift).
+    """
     result = indexed_retriever.retrieve(query)
     assert result.chunks, f"No chunks returned for: {query}"
     top = result.chunks[0]
     assert top.scheme_id == expected_scheme_id
     assert top.page_or_section == expected_section
-    assert expected_snippet in top.text
+    assert re.search(expected_pattern, top.text), f"{expected_pattern!r} not in chunk:\n{top.text}"
 
 
 def test_retriever_needs_disambiguation(indexed_retriever: Retriever) -> None:
