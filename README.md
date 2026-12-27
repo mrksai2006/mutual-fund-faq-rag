@@ -1,4 +1,4 @@
-# HDFC Mutual Fund FAQ Assistant
+# Mutual Fund FAQ Assistant For HDFC
 
 A facts-only RAG assistant that answers objective questions about five HDFC mutual fund schemes — expense ratio, exit load, minimum SIP, lock-in, benchmark — with a single source link and zero investment advice.
 
