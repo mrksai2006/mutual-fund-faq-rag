@@ -21,7 +21,7 @@ class Settings(BaseSettings):
 
     groq_api_key: str = ""
     groq_model: str = "openai/gpt-oss-120b"
-    groq_model_fast: str = "qwen/qwen3.6-27b"
+    groq_model_fast: str = "qwen/qwen3.8-27b"
     groq_max_tokens: int = 256
     groq_generation_max_tokens: int = 128
     groq_temperature: float = 0.1

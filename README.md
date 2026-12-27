@@ -24,7 +24,7 @@ A facts-only RAG assistant that answers objective questions about five HDFC mutu
 | Backend | Python 3.11, FastAPI, Uvicorn |
 | Retrieval | ChromaDB, sentence-transformers (`BAAI/bge-small-en-v1.5`), custom scheme resolver + section router |
 | Ingestion | httpx, BeautifulSoup, trafilatura, custom section-aware chunker |
-| Generation | Groq (`openai/gpt-oss-120b`, fast model `qwen/qwen3.6-27b`) with rate limiting |
+| Generation | Groq (`openai/gpt-oss-120b`, fast model `qwen/qwen3.8-27b`) with rate limiting |
 | Frontend | React 18, TypeScript, Vite, Tailwind CSS |
 | Tooling | pytest, GitHub Actions |
 
@@ -173,7 +173,7 @@ See [`.env.example`](.env.example). Main ones:
 | --- | --- | --- | --- |
 | `GROQ_API_KEY` | Yes (for answers) | — | Groq API key |
 | `GROQ_MODEL` | No | `openai/gpt-oss-120b` | Primary generation model |
-| `GROQ_MODEL_FAST` | No | `qwen/qwen3.6-27b` | Strict-retry / classifier model |
+| `GROQ_MODEL_FAST` | No | `qwen/qwen3.8-27b` | Strict-retry / classifier model |
 | `EMBEDDING_MODEL` | No | `BAAI/bge-small-en-v1.5` | Local embedding model |
 | `CHROMA_PERSIST_DIR` | No | `data/index` | Vector store path |
 | `GROQ_RPM` / `GROQ_RPD` / `GROQ_TPM` / `GROQ_TPD` | No | free-tier defaults | Rate-limit guards |

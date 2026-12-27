@@ -2,7 +2,14 @@
 
 from __future__ import annotations
 
+from src.config.settings import Settings
 from src.generation.groq_client import clean_model_output, effective_max_tokens
+
+
+def test_default_models() -> None:
+    settings = Settings(groq_api_key="")
+    assert settings.groq_model == "openai/gpt-oss-120b"
+    assert settings.groq_model_fast == "qwen/qwen3.8-27b"
 
 
 def test_clean_model_output_strips_redacted_thinking() -> None:
@@ -19,6 +26,6 @@ def test_clean_model_output_strips_think_tags() -> None:
 
 
 def test_effective_max_tokens_for_reasoning_models() -> None:
-    assert effective_max_tokens("qwen/qwen3.6-27b", 16) == 512
+    assert effective_max_tokens("qwen/qwen3.8-27b", 16) == 512
     assert effective_max_tokens("openai/gpt-oss-20b", 16) == 64
     assert effective_max_tokens("some-other-model", 16) == 16
