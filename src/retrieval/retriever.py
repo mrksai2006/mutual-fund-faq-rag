@@ -58,13 +58,17 @@ class Retriever:
         section_route = route_section(query)
 
         where = {"scheme_id": scheme_match.scheme_id} if scheme_match.scheme_id else None
+        total = max(self.collection.count(), 1)
         n_results = 3 if scheme_match.scheme_id else 5
-        n_results = min(n_results, max(self.collection.count(), 1))
+        n_results = min(n_results, total)
+        # Fetch a wider candidate pool so the routed-section boost is applied before
+        # truncating to the top-k returned to the caller.
+        candidate_pool = min(total, n_results * 3)
 
         query_embedding = self.embedder.embed_query(query)
         raw = self.collection.query(
             query_embeddings=[query_embedding],
-            n_results=n_results,
+            n_results=candidate_pool,
             where=where,
             include=["documents", "metadatas", "distances"],
         )
