@@ -9,6 +9,7 @@ from src.generation.generator import (
     build_answer_response,
     build_low_confidence_response,
 )
+from src.generation.groq_client import GroqModelUnavailableError
 from src.generation.rate_limiter import GroqRateLimitExceeded
 from src.generation.refusal import AssistantResponse, build_refusal, refusal_from_classification
 from src.generation.validator import validate_answer
@@ -99,6 +100,14 @@ class Pipeline:
                 else:
                     text = self.generator.generate(message, chunks, strict=strict)
             except GroqRateLimitExceeded:
+                return build_low_confidence_response(
+                    scheme_name=primary.scheme_name,
+                    source_url=primary.source_url,
+                    document_date=primary.document_date,
+                )
+            except GroqModelUnavailableError:
+                # A preview/optional fallback model being unavailable must never become
+                # a 500: degrade to the safe, sourced low-confidence answer instead.
                 return build_low_confidence_response(
                     scheme_name=primary.scheme_name,
                     source_url=primary.source_url,

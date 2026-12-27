@@ -3,13 +3,22 @@
 from __future__ import annotations
 
 from src.config.settings import Settings
-from src.generation.groq_client import clean_model_output, effective_max_tokens
+from src.generation.groq_client import (
+    GroqModelUnavailableError,
+    clean_model_output,
+    effective_max_tokens,
+)
 
 
 def test_default_models() -> None:
     settings = Settings(groq_api_key="")
     assert settings.groq_model == "openai/gpt-oss-120b"
     assert settings.groq_model_fast == "qwen/qwen3.8-27b"
+
+
+def test_model_unavailable_error_is_a_value_error() -> None:
+    """Existing callers catching ValueError still work."""
+    assert issubclass(GroqModelUnavailableError, ValueError)
 
 
 def test_clean_model_output_strips_redacted_thinking() -> None:

@@ -9,6 +9,7 @@ import pytest
 
 from src.config.settings import REFUSAL_CITATION_URL, get_settings
 from src.generation.generator import Generator
+from src.generation.groq_client import GroqModelUnavailableError
 from src.generation.pipeline import Pipeline
 from src.generation.rate_limiter import GroqRateLimitExceeded
 from src.generation.refusal import DISCLAIMER
@@ -121,6 +122,26 @@ def test_pipeline_rate_limit_falls_back(indexed_retriever: Retriever) -> None:
             raise GroqRateLimitExceeded("Daily Groq quota exhausted")
 
     generator = Generator(groq_client=_RateLimitedClient())  # type: ignore[arg-type]
+    pipeline = Pipeline(retriever=indexed_retriever, generator=generator)
+    response = pipeline.answer_query(
+        "What is the expense ratio of HDFC Large Cap Fund Direct Growth?"
+    )
+    assert response.type == "answer"
+    assert "couldn't find verified information" in response.text.lower()
+    assert response.citation["url"].startswith("https://groww.in/mutual-funds/")
+
+
+def test_pipeline_fast_model_unavailable_falls_back(indexed_retriever: Retriever) -> None:
+    """A preview/optional fast model being unavailable must not raise a 500."""
+
+    class _PrimaryInvalidFastUnavailable:
+        def chat(self, **kwargs: object) -> str:
+            model = kwargs.get("model")
+            if "qwen" in str(model).lower():
+                raise GroqModelUnavailableError("Groq model 'qwen/qwen3.8-27b' is unavailable.")
+            return "One. Two. Three. Four."  # primary answer fails sentence-count validation
+
+    generator = Generator(groq_client=_PrimaryInvalidFastUnavailable())  # type: ignore[arg-type]
     pipeline = Pipeline(retriever=indexed_retriever, generator=generator)
     response = pipeline.answer_query(
         "What is the expense ratio of HDFC Large Cap Fund Direct Growth?"

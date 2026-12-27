@@ -43,6 +43,10 @@ def is_primary_model(model: str, settings: Settings) -> bool:
     return model == settings.groq_model
 
 
+class GroqModelUnavailableError(ValueError):
+    """Raised when a configured Groq model is unavailable (e.g. preview model not enabled)."""
+
+
 class GroqClient:
     def __init__(self, settings: Settings | None = None) -> None:
         self.settings = settings or get_settings()
@@ -76,7 +80,7 @@ class GroqClient:
                 max_tokens=max_tokens,
             )
         except NotFoundError as exc:
-            raise ValueError(
+            raise GroqModelUnavailableError(
                 f"Groq model '{model}' is unavailable. "
                 f"Check GROQ_MODEL / GROQ_MODEL_FAST in .env against "
                 f"https://console.groq.com/docs/models"

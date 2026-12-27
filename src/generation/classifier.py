@@ -194,7 +194,10 @@ def classify_query(
         return ClassificationResult("factual", "heuristic", "fund_related")
 
     if use_groq and get_settings().groq_api_key:
-        return _classify_with_groq(normalized, groq_client)
+        try:
+            return _classify_with_groq(normalized, groq_client)
+        except Exception:  # optional fast model unavailable/rate-limited → keep the heuristic result
+            pass
 
     return ClassificationResult("out_of_scope", "heuristic", "not_fund_related")
 
