@@ -4,10 +4,10 @@ ELSS • 3Y Lock-in
 Equity
 ELSS
 Very High Risk
-+11.01
++10.28
 %
 3Y annualised
-+0.37
+-0.34
 %
 1D
 1M
@@ -16,8 +16,8 @@ Very High Risk
 3Y
 5Y
 All
-NAV: 28 Dec '26
-₹1,570.60
+NAV: 29 Dec '26
+₹1,565.25
 Min. for SIP
 ₹500
 Fund size (AUM)
@@ -40,20 +40,20 @@ Historic returns
 Returns
 1 year
 ₹60,000
-₹62,833
-+ 4.72 %
+₹62,973
++ 4.96 %
 3 years
 ₹1,80,000
-₹1,95,964
-+ 8.87 %
+₹1,96,547
++ 9.19 %
 5 years
 ₹3,00,000
-₹4,11,571
-+ 37.19 %
+₹4,12,460
++ 37.49 %
 10 years
 ₹6,00,000
-₹12,88,904
-+ 114.82 %
+₹12,91,634
++ 115.27 %
 
 Holdings ( 62 )
 
@@ -340,10 +340,10 @@ Name
 10Y
 All
 Fund returns
-+11.0%
-+15.4%
-+14.3%
-+14.1%
++10.3%
++15.2%
++14.4%
++14.2%
 Category average ( Equity ELSS )
 +9.6%
 +12.1%
@@ -472,7 +472,7 @@ HDFC Innovation Fund Direct Growth
 
 About HDFC ELSS Tax Saver Fund Direct Plan Growth
 
-HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹1,570.60.
+HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 29 Dec 2026 is ₹1,565.25.
 The HDFC ELSS Tax Saver Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
 ;
 
@@ -929,10 +929,10 @@ Others
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 1 year | ₹60,000 | ₹62,833 | +4.72% | |
-| 3 years | ₹1,80,000 | ₹1,95,964 | +8.87% | |
-| 5 years | ₹3,00,000 | ₹4,11,571 | +37.19% | |
-| 10 years | ₹6,00,000 | ₹12,88,904 | +114.82% |
+| 1 year | ₹60,000 | ₹62,973 | +4.96% | |
+| 3 years | ₹1,80,000 | ₹1,96,547 | +9.19% | |
+| 5 years | ₹3,00,000 | ₹4,12,460 | +37.49% | |
+| 10 years | ₹6,00,000 | ₹12,91,634 | +115.27% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
 | ICICI Bank Ltd | Financial | Equity | 10.20% |
@@ -999,6 +999,6 @@ Others
 | SBI Funds Management Ltd | Financial | Equity | 0.05% |
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +11.0% | +15.4% | +14.3% | +14.1% |
+| Fund returns | +10.3% | +15.2% | +14.4% | +14.2% |
 | Category average (Equity ELSS) | +9.6% | +12.1% | +14.9% | +17.2% |
 | Rank (Equity ELSS) | 8 | 3 | 19 | -- |
