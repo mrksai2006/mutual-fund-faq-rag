@@ -4,10 +4,10 @@ ELSS • 3Y Lock-in
 Equity
 ELSS
 Very High Risk
-+10.28
++9.92
 %
 3Y annualised
--0.34
+-1.00
 %
 1D
 1M
@@ -16,8 +16,8 @@ Very High Risk
 3Y
 5Y
 All
-NAV: 29 Dec '26
-₹1,565.25
+NAV: 30 Dec '26
+₹1,549.64
 Min. for SIP
 ₹500
 Fund size (AUM)
@@ -40,20 +40,20 @@ Historic returns
 Returns
 1 year
 ₹60,000
-₹62,973
-+ 4.96 %
+₹62,223
++ 3.71 %
 3 years
 ₹1,80,000
-₹1,96,547
-+ 9.19 %
+₹1,93,998
++ 7.78 %
 5 years
 ₹3,00,000
-₹4,12,460
-+ 37.49 %
+₹4,06,856
++ 35.62 %
 10 years
 ₹6,00,000
-₹12,91,634
-+ 115.27 %
+₹12,73,991
++ 112.33 %
 
 Holdings ( 62 )
 
@@ -267,7 +267,7 @@ Equity
 0.37%
 GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100
 Entities
-GOI Securities
+Govt. Bond
 0.30%
 ABB India Ltd
 Industrials
@@ -291,7 +291,7 @@ Equity
 0.19%
 Repo
 Unspecified
-Repo
+Govt. Bond
 0.18%
 Tata Motors Ltd
 Industrials
@@ -340,19 +340,19 @@ Name
 10Y
 All
 Fund returns
-+10.3%
-+15.2%
-+14.4%
-+14.2%
++9.9%
++14.9%
++14.1%
++14.0%
 Category average ( Equity ELSS )
 +9.6%
 +12.1%
 +14.9%
 +17.2%
 Rank ( Equity ELSS )
-8
+9
 3
-19
+17
 --
 
 Understand terms
@@ -472,7 +472,7 @@ HDFC Innovation Fund Direct Growth
 
 About HDFC ELSS Tax Saver Fund Direct Plan Growth
 
-HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 29 Dec 2026 is ₹1,565.25.
+HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹1,549.64.
 The HDFC ELSS Tax Saver Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
 ;
 
@@ -929,10 +929,10 @@ Others
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 1 year | ₹60,000 | ₹62,973 | +4.96% | |
-| 3 years | ₹1,80,000 | ₹1,96,547 | +9.19% | |
-| 5 years | ₹3,00,000 | ₹4,12,460 | +37.49% | |
-| 10 years | ₹6,00,000 | ₹12,91,634 | +115.27% |
+| 1 year | ₹60,000 | ₹62,223 | +3.71% | |
+| 3 years | ₹1,80,000 | ₹1,93,998 | +7.78% | |
+| 5 years | ₹3,00,000 | ₹4,06,856 | +35.62% | |
+| 10 years | ₹6,00,000 | ₹12,73,991 | +112.33% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
 | ICICI Bank Ltd | Financial | Equity | 10.20% |
@@ -986,19 +986,19 @@ Others
 | Suven Pharmaceuticals Ltd | Healthcare | Equity | 0.42% |
 | The Ramco Cements Ltd | Materials | Equity | 0.39% |
 | LG Electronics India Ltd. | Consumer Discretionary | Equity | 0.37% |
-| GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100 | Entities | GOI Securities | 0.30% |
+| GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100 | Entities | Govt. Bond | 0.30% |
 | ABB India Ltd | Industrials | Equity | 0.29% |
 | Cyient Ltd | Technology | Equity | 0.26% |
 | TeamLease Services Ltd | Industrials | Equity | 0.25% |
 | Rubicon Research Ltd. | Healthcare | Equity | 0.25% |
 | Hitachi Energy India Ltd | Industrials | Equity | 0.19% |
-| Repo | Unspecified | Repo | 0.18% |
+| Repo | Unspecified | Govt. Bond | 0.18% |
 | Tata Motors Ltd | Industrials | Equity | 0.15% |
 | Net Current Assets | Unspecified | Net Current Assets | 0.07% |
 | JK Lakshmi Cement Ltd | Materials | Equity | 0.07% |
 | SBI Funds Management Ltd | Financial | Equity | 0.05% |
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +10.3% | +15.2% | +14.4% | +14.2% |
+| Fund returns | +9.9% | +14.9% | +14.1% | +14.0% |
 | Category average (Equity ELSS) | +9.6% | +12.1% | +14.9% | +17.2% |
-| Rank (Equity ELSS) | 8 | 3 | 19 | -- |
+| Rank (Equity ELSS) | 9 | 3 | 17 | -- |
