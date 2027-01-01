@@ -7,7 +7,7 @@ Very High Risk
 +9.92
 %
 3Y annualised
--1.00
++1.22
 %
 1D
 1M
@@ -16,8 +16,8 @@ Very High Risk
 3Y
 5Y
 All
-NAV: 30 Dec '26
-₹1,549.64
+NAV: 31 Dec '26
+₹1,568.57
 Min. for SIP
 ₹500
 Fund size (AUM)
@@ -341,7 +341,7 @@ Name
 All
 Fund returns
 +9.9%
-+14.9%
++14.6%
 +14.1%
 +14.0%
 Category average ( Equity ELSS )
@@ -472,7 +472,7 @@ HDFC Innovation Fund Direct Growth
 
 About HDFC ELSS Tax Saver Fund Direct Plan Growth
 
-HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹1,549.64.
+HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 31 Dec 2026 is ₹1,568.57.
 The HDFC ELSS Tax Saver Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
 ;
 
@@ -554,7 +554,7 @@ Bonds
 Credit
 US Stocks
 © 2016-
-2026
+2027
 Groww. All rights reserved.
 Version:
 8.3.6
@@ -999,6 +999,6 @@ Others
 | SBI Funds Management Ltd | Financial | Equity | 0.05% |
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +9.9% | +14.9% | +14.1% | +14.0% |
+| Fund returns | +9.9% | +14.6% | +14.1% | +14.0% |
 | Category average (Equity ELSS) | +9.6% | +12.1% | +14.9% | +17.2% |
 | Rank (Equity ELSS) | 9 | 3 | 17 | -- |
