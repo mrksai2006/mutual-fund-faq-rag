@@ -6,10 +6,10 @@
   "document_type": "groww_scheme_page",
   "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
   "source_domain": "groww.in",
-  "document_date": "2026-12-31",
-  "parsed_at": "2027-01-01T13:04:12Z",
-  "fetched_at": "2027-01-01T13:04:10Z",
+  "document_date": "2027-01-01",
+  "parsed_at": "2027-01-02T11:42:07Z",
+  "fetched_at": "2027-01-02T11:42:06Z",
   "parse_method": "beautifulsoup+trafilatura",
-  "char_count": 19465,
+  "char_count": 19468,
   "raw_html_path": "data/raw/hdfc-elss-tax-saver-fund-direct-plan-growth/page.html"
 }
